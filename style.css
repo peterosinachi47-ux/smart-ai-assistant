@@ -1,0 +1,133 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1020;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 0;
+  border-bottom: 1px solid #263047;
+}
+
+.logo {
+  background: #6558f5;
+  width: 48px;
+  height: 48px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+}
+
+header h1 {
+  font-size: 23px;
+}
+
+header p {
+  color: #9ba8c3;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+main {
+  flex: 1;
+  padding: 30px 0;
+}
+
+.welcome {
+  text-align: center;
+  margin: 80px 0 40px;
+}
+
+.welcome h2 {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.welcome p {
+  color: #9ba8c3;
+  line-height: 1.6;
+}
+
+#chat-form {
+  display: flex;
+  gap: 10px;
+  background: #171f33;
+  padding: 12px;
+  border: 1px solid #303c55;
+  border-radius: 16px;
+}
+
+#user-input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 15px;
+}
+
+#user-input::placeholder {
+  color: #8b97ae;
+}
+
+button {
+  background: #6558f5;
+  color: white;
+  border: none;
+  padding: 13px 19px;
+  border-radius: 11px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5144d5;
+}
+
+.message {
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.user {
+  background: #292d55;
+  margin-left: 35px;
+}
+
+.bot {
+  background: #19243a;
+  margin-right: 20px;
+}
+
+footer {
+  color: #75819b;
+  text-align: center;
+  font-size: 12px;
+  padding: 20px 0;
+}
