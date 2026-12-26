@@ -52,9 +52,13 @@ const server = http.createServer(async (req, res) => {
 if (!response.ok) {
   console.error("Gemini API error:", response.status, data);
 
-  res.writeHead(502);
+  res.writeHead(502, {
+    "Content-Type": "application/json"
+  });
+
   return res.end(JSON.stringify({
-    error: "Gemini request failed. Check Render logs."
+    error: data.error?.message || "Gemini API request failed.",
+    status: response.status
   }));
 }
 
