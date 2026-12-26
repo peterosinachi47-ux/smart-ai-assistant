@@ -49,12 +49,14 @@ const server = http.createServer(async (req, res) => {
 
       const data = await response.json();
 
-      if (!response.ok) {
-        res.writeHead(502);
-        return res.end(JSON.stringify({
-          error: "Gemini request failed. Check your API configuration."
-        }));
-      }
+if (!response.ok) {
+  console.error("Gemini API error:", response.status, data);
+
+  res.writeHead(502);
+  return res.end(JSON.stringify({
+    error: "Gemini request failed. Check Render logs."
+  }));
+}
 
       const answer = data.steps
         ?.filter(step => step.type === "model_output")
